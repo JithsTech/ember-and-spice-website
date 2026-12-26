@@ -4,8 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience exceptional fine dining at EMBER & SPICE. Discover signature dishes, elegant ambience, and memorable dining experiences.">
+    <meta name="theme-color" content="#171717">
 
     <title>EMBER & SPICE | Fine Dining</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png">
 
     <link rel="stylesheet" href="style.css">
 
@@ -79,6 +82,7 @@
         <img
             src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0"
             alt="Elegant fine dining experience"
+            loading="lazy"
         >
     </div>
 
@@ -123,7 +127,7 @@
     <div class="menu-grid">
 
         <div class="menu-card">
-            <img src="https://images.unsplash.com/photo-1544025162-d76694265947" alt="Grilled meat platter">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947" alt="Grilled meat platter" loading="lazy">
             <div class="menu-info">
                 <span class="category">CHEF'S SPECIAL</span>
                 <h3>Grilled Signature Steak</h3>
@@ -133,7 +137,7 @@
         </div>
 
         <div class="menu-card">
-            <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327" alt="Gourmet dish">
+            <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327" alt="Gourmet dish" loading="lazy">
             <div class="menu-info">
                 <span class="category">FAVOURITE</span>
                 <h3>Golden Herb Platter</h3>
@@ -143,7 +147,7 @@
         </div>
 
         <div class="menu-card">
-            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38" alt="Gourmet pizza">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38" alt="Gourmet pizza" loading="lazy">
             <div class="menu-info">
                 <span class="category">SIGNATURE</span>
                 <h3>Artisan Special Pizza</h3>
@@ -171,7 +175,7 @@
             <p>"An absolutely beautiful dining experience. 
             The ambience, food and hospitality were exceptional."</p>
             <h3>Arjun M.</h3>
-            <small>Verified Guest</small>
+            <small>Sample Guest Review</small>
         </div>
 
         <div class="review-card">
@@ -179,7 +183,7 @@
             <p>"Every dish was beautifully presented and full of flavour.
             Definitely worth visiting again."</p>
             <h3>Priya R.</h3>
-            <small>Verified Guest</small>
+            <small>Sample Guest Review</small>
         </div>
 
         <div class="review-card">
@@ -187,7 +191,7 @@
             <p>"Perfect atmosphere for a special evening.
             The attention to detail was impressive."</p>
             <h3>Rahul K.</h3>
-            <small>Verified Guest</small>
+            <small>Sample Guest Review</small>
         </div>
 
     </div>
@@ -213,7 +217,7 @@
 
             <input type="email" placeholder="Your Email" required>
 
-            <input type="date" required>
+            <input type="date" id="reservation-date" required>
 
             <select required>
                 <option value="">Number of Guests</option>
@@ -232,7 +236,20 @@
 
 </section>
 
+<!-- Floating WhatsApp Button -->
+<a
+    href="https://wa.me/919XXXXXXXXX"
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contact us on WhatsApp"
+>
+    WhatsApp
+</a>
 
+<button id="back-to-top" aria-label="Back to top">
+    ↑
+</button>
 <!-- Footer -->
 
 <footer id="contact">
