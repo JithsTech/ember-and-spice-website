@@ -4,7 +4,7 @@ const reservationForm = document.getElementById("reservation-form");
 
 // Replace this with the restaurant's WhatsApp number.
 // Format: Country code + mobile number, without + or spaces.
-const restaurantNumber = "917904664751";
+const restaurantNumber = "919xxxxxxxxx";
 
 reservationForm.addEventListener("submit", function(event) {
 
@@ -114,4 +114,31 @@ document.querySelectorAll("#nav-links a").forEach(link => {
 
     });
 
+});
+// Prevent past reservation dates
+const reservationDate = document.getElementById("reservation-date");
+
+const today = new Date();
+const localToday = new Date(
+    today.getTime() - today.getTimezoneOffset() * 60000
+).toISOString().split("T")[0];
+
+reservationDate.min = localToday;
+
+// Back to Top Button
+const backToTop = document.getElementById("back-to-top");
+
+window.addEventListener("scroll", () => {
+    if (window.scrollY > 400) {
+        backToTop.classList.add("show");
+    } else {
+        backToTop.classList.remove("show");
+    }
+});
+
+backToTop.addEventListener("click", () => {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
 });
