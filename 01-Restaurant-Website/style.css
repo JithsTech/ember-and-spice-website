@@ -735,14 +735,14 @@ footer > p:first-of-type {
 
     .whatsapp-float {
         right: 15px;
-        bottom: 18px;
+        bottom: 100px;
         padding: 11px 17px;
         font-size: 13px;
     }
 
     #back-to-top {
         right: 18px;
-        bottom: 75px;
+        bottom: 165px;
         width: 38px;
         height: 38px;
         font-size: 21px;
